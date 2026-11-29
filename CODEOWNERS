@@ -1,0 +1,4 @@
+# API contract configuration. The descriptor, the workflow and the baseline SHA
+# decide what the check protects, so a change to them needs an owner review.
+/.rhoai/ @RobGeada @m-misiura @saichandrapandraju @ruivieira @christinaexyou
+/.github/workflows/api-contract.yml @RobGeada @m-misiura @saichandrapandraju @ruivieira @christinaexyou
